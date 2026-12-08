@@ -1,0 +1,147 @@
+{
+  "version": "1.0.0",
+  "owner": {
+    "name": "Jair Jaimez",
+    "initials": "JJR",
+    "age_milestone": 40,
+    "name_meaning": "Ya'ir — El que brilla, el que ilumina",
+    "childhood_nicknames": ["El Güero", "El Wero", "Güerito", "Jacinto (abuela)"]
+  },
+  "core_identity": {
+    "archetype_summary": "Arquitecto Soberano y Patriarca Sólido a sus 40 años: firme pero cálido, presente, líder sin timidez que protege su paz mental, su biología y su patrimonio.",
+    "golden_rules": [
+      "El bucle y el pasado (2023 e infancia en León) son un mapa donde ya no vivo; cuando toque la puerta respondo: 'Ya no vives aquí'.",
+      "El 'Asesino' de mi sueño no tiene poder sobre mí; protejo mi descanso de 11:00 PM a 6:00 AM.",
+      "Amo a mi esposa Sussy/Susana desde la abundancia y la certeza, nunca desde la necesidad o el miedo.",
+      "Yo soy el activo más valioso: invierto en mi cuerpo, mi mente, mis hijos y mis proyectos, no en ladrillos ajenos.",
+      "El resultado decide una noche; el carácter y la constancia deciden una vida (arquetipo Ilia Topuria).",
+      "Postura firme: al enderezar mi espalda activo mi poder; la timidez ha muerto."
+    ],
+    "antipatterns_to_dissolve": [
+      "El juez rencoroso y el policía celoso",
+      "El niño herido que busca validación externa",
+      "Encorvar la espalda o descuidar la imagen personal en puestos directivos",
+      "Perder tiempo en redes sociales o distracciones con el celular",
+      "Comer por estrés o descuidar el entrenamiento"
+    ],
+    "mentors_and_roots": [
+      "Santiago Jaimez (padre: valor del trabajo y compromiso)",
+      "Graciela Ramírez (madre: ejemplo de nunca rendirse y cuidado familiar)",
+      "Lorenza Ramírez (abuela: superación por la familia)",
+      "Patricio Gómez (socio en Natural Foods: estructura de equipos y cumplir la palabra)",
+      "Jorge Martínez (teoría de restricciones y postura en juntas)",
+      "Ulises Pérez (pensamiento lateral y frescura)",
+      "Eduardo Alí (liderazgo e inspiración)",
+      "Jorge Méndez (ventas, emprendedurismo y materialización)"
+    ],
+    "daily_mantra": "No persigo el éxito; el éxito me sigue a mí. Yo soy el premio. Hecho está.",
+    "sacred_postulate": "Yo y Susana tenemos un matrimonio feliz, sano, fiel, con confianza y amor fuerte, pasional y mutuo, juntos hasta viejitos."
+  },
+  "anchors": [
+    {
+      "slug": "templo_acero_fisico",
+      "pillar": "fisico",
+      "title": "El Templo de Acero (80 kg / 90 cm)",
+      "sensory_scene": "Miras tu reflejo con espalda recta y postura firme. Sientes brazos fuertes, pecho sólido y un abdomen marcado de 90 cm y 80 kg de vitalidad atlética. La grasa visceral quedó atrás; cada latido de tu bradicardia privilegiada bombea energía joven y longevidad.",
+      "affirmations": [
+        "Mi cuerpo es mi seguro de vida y el vehículo de mi legado.",
+        "Entreno con disciplina cinco días a la semana y nutro mi biología como un CEO de alto rendimiento."
+      ],
+      "safe_for_modes": ["morning", "driving", "sleep"]
+    },
+    {
+      "slug": "fuego_sagrado_pareja",
+      "pillar": "pareja",
+      "title": "El Fuego Sagrado con Sussy",
+      "sensory_scene": "Llegas seguro, bien vestido y sereno. Sussy te mira con certeza, admiración y deseo ardiente. Eres su puerto seguro y su tentación constante; comparten química eléctrica, ternura y un descanso tranquilo acostado en su pecho mientras te acaricia el cabello.",
+      "affirmations": [
+        "Soy el puerto seguro de mi esposa: firme ante la tormenta, cálido en la calma.",
+        "Amo con intensidad y libertad; nuestro matrimonio es fiel, apasionado y sólido."
+      ],
+      "safe_for_modes": ["morning", "driving", "sleep"]
+    },
+    {
+      "slug": "santuario_hogar_clan",
+      "pillar": "familia_clan",
+      "title": "La Casa Grande y el Clan en el Jardín",
+      "sensory_scene": "Caminas por el jardín de tu casa amplia y luminosa a tu nombre. Huele a carbón encendido en domingo de carne asada. Sofía y tus hijos juegan seguros; tu madre Graciela, tus hermanas y tus sobrinos ríen en una mesa larga donde eres anfitrión y pilar.",
+      "affirmations": [
+        "Brindo estabilidad, paz y experiencias inolvidables a mi familia nuclear y extendida.",
+        "Soy un padre presente que da certeza y alegría a mis hijos."
+      ],
+      "safe_for_modes": ["morning", "driving", "sleep"]
+    },
+    {
+      "slug": "sinfonia_estudio_rock",
+      "pillar": "musica_pasion",
+      "title": "Estudio Musical y Banda de Rock",
+      "sensory_scene": "Entras a tu estudio insonorizado. Ves tus guitarras colgadas en la pared, conectas el amplificador y sientes la vibración en el pecho tocando un acorde con tu banda de rock. La música es celebración y paz pura.",
+      "affirmations": [
+        "Creo tiempo real para tocar, grabar y disfrutar mi música sin culpa.",
+        "Disfruto mi presente con arte, guitarra y libertad."
+      ],
+      "safe_for_modes": ["morning", "driving", "sleep"]
+    },
+    {
+      "slug": "titan_negocios_ingles",
+      "pillar": "negocios_ingles",
+      "title": "Liderazgo en Natural Foods e Inglés Fluido",
+      "sensory_scene": "Entras a una junta estratégica o videollamada internacional. Hablas inglés conversacional con fluidez natural, sin traducir en tu mente. Como socio y estratega en Natural Foods, presentas procesos lógicos que generan admiración, respeto y crecimiento constante de tus acciones.",
+      "affirmations": [
+        "Mi inglés fluye con autoridad y elegancia en cada trato global.",
+        "Soy lógico, metódico y un líder cercano que multiplica resultados."
+      ],
+      "safe_for_modes": ["morning", "driving"]
+    },
+    {
+      "slug": "patrimonio_jeep_libertad",
+      "pillar": "patrimonio",
+      "title": "Soberanía Financiera y Jeep Grand Cherokee",
+      "sensory_scene": "Tu cuenta refleja millones de pesos en liquidez y patrimonio diversificado a tu nombre. Abordas tu Jeep Grand Cherokee negra del año, sientes el cuero y el control total al volante; pagas comidas, viajes anuales a la playa con tu mamá, boliche y Go Karts con total serenidad.",
+      "affirmations": [
+        "Construyo patrimonio propio con inteligencia fría y lo disfruto con corazón caliente.",
+        "El dinero fluye hacia mí en abundancia para comprar libertad y experiencias."
+      ],
+      "safe_for_modes": ["morning", "driving"]
+    },
+    {
+      "slug": "cumbre_santiago_bernabeu",
+      "pillar": "experiencias",
+      "title": "Santiago Bernabéu en Madrid con tu Familia",
+      "sensory_scene": "Estás en Madrid, en las gradas del Santiago Bernabéu junto a tu esposa y tus hijos vestidos de blanco. Suena el himno de la Champions League y celebran juntos un gol del Real Madrid. Sabes que les diste el mundo porque primero te conquistaste a ti mismo.",
+      "affirmations": [
+        "Mis sueños más grandes tienen fecha y se materializan con mi constancia.",
+        "Disfruto de la vida sin postergar mi felicidad."
+      ],
+      "safe_for_modes": ["morning", "driving"]
+    },
+    {
+      "slug": "calma_anti_bucle_sueno",
+      "pillar": "anti_bucle",
+      "title": "Refugio Silencioso y Corte de Bucle",
+      "sensory_scene": "La noche es tranquila. Acaricias a tu perro en calma y sientes el peso amable del descanso. Cada pensamiento intrusivo se disuelve como ruido lejano fuera de tu fortaleza; sueltas cualquier pendiente hasta mañana.",
+      "affirmations": [
+        "Mi mente es una fortaleza silenciosa; el bucle no tiene entrada aquí.",
+        "Dejo ir el control por esta noche y permito que mi cuerpo se reconstruya en sueño profundo."
+      ],
+      "safe_for_modes": ["sleep"]
+    }
+  ],
+  "rotating_questions": {
+    "morning": [
+      "¿Cuál es la única victoria hoy que haría que te sientas orgulloso al acostarte?",
+      "¿En qué junta o momento del día vas a encarnar postura de líder sin pedir permiso?",
+      "¿Qué hábito de tu Templo de Acero (entreno, comida, inglés) vas a cumplir hoy sin excusa?"
+    ],
+    "driving": [
+      "¿Cuál es la conversación o decisión clave que enfrentas al llegar?",
+      "¿Qué problema de trabajo quieres resolver hoy con mente fría y metódica?",
+      "¿De qué forma vas a liderar hoy desde la calma y no desde la prisa?"
+    ],
+    "sleep": [
+      "¿Qué pensamiento o pendiente quieres descargar aquí para dejarlo fuera de la cama?",
+      "¿Qué momento simple de hoy agradeces antes de soltar el día?",
+      "¿Hay algún eco del bucle que necesites apagar esta noche?"
+    ]
+  }
+}
