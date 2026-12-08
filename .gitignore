@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Local DB & generated audio
+*.db
+*.sqlite
+*.sqlite3
+local_storage/
+backend/local_storage/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.DS_Store
